@@ -1,0 +1,13 @@
+
+- Create conda enviroment 
+conda create --name YoloV11-312 python=3.12
+conda activate YoloV11-312
+
+nvcc --version
+
+# CUDA 12.8
+pip install torch==2.7.1 torchvision==0.22.1 torchaudio==2.7.1 --index-url https://download.pytorch.org/whl/cu128
+
+# install YoloV11
+pip install ultralytics==8.3.176
+

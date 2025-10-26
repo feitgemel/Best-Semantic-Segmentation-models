@@ -18,7 +18,8 @@ Detectron2 offers an awesome panoptic segmentation model, widely regarded as one
 
 <br/><br/> 
 
-You can find the link for the [tutorial](https://youtu.be/MuzNooUNZSY) here. 
+You can find the link for the [post tutorial](https://eranfeit.net/make-instance-segmentation-easy-with-detectron2/) here.  
+You can find the link for the [video tutorial](https://youtu.be/MuzNooUNZSY) here. 
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
 

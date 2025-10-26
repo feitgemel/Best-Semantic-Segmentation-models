@@ -17,7 +17,8 @@ We will learn to install it on Windows and Linux , and code the inference Python
 
 <br/><br/> 
 
-You can find the link for the [tutorial](https://youtu.be/TDEsukREsDM) here. 
+You can find the link for the [post tutorial](https://eranfeit.net/make-instance-segmentation-easy-with-detectron2/) here. 
+You can find the link for the [video tutorial](https://youtu.be/TDEsukREsDM) here. 
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
 

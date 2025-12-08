@@ -1,4 +1,4 @@
-# Link to the dataset : https://www.kaggle.com/datasets/beosup/lung-segment/data
+# Link to the dataset : https://drive.google.com/drive/folders/15UlszBbKC4v_ijrIduRj0Jvy1uLdB_HO?usp=drive_link
 
 # Part 1: Data Preparation (save PyTorch-ready dataset info)
 # Prepare the dataset for training a Mask R-CNN model on lung image segmentation.

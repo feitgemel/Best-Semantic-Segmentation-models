@@ -18,6 +18,7 @@ Detectron2 offers an awesome panoptic segmentation model, widely regarded as one
 
 <br/><br/> 
 
+Link for the full [blog post](https://eranfeit.net/detectron2-panoptic-segmentation-made-easy-for-beginners/) here.  
  
 You can find the link for the [video tutorial](https://youtu.be/MuzNooUNZSY) here. 
 

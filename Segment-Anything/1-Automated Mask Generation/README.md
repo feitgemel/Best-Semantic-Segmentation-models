@@ -18,6 +18,8 @@ We will install the relevant Python libraries ,  and write the Python script for
 
 <br/><br/> 
 
+Full post with the code [here](https://eranfeit.net/segment-anything-tutorial-fast-auto-masks-in-python/) . 
+
 You can find the link for the [tutorial](https://youtu.be/vmDs2d0CTFk) here. 
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)

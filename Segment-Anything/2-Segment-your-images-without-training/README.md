@@ -20,6 +20,10 @@ We will install the relevant Python libraries ,  and write the Python script for
 
 You can find the link for the [tutorial](https://youtu.be/8ZkKg9imOH8) here. 
 
+Full post with the code [here](https://eranfeit.net/segment-anything-python-no-training-image-masks/) . 
+
+Post for Medium users [here](https://medium.com/@feitgemel/segment-anything-python-no-training-image-masks-3785b8c4af78) .
+
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
 
 

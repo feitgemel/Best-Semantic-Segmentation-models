@@ -15,6 +15,7 @@ In this tutorial we will learn how to use Opencv to grab the mouse coordinates ,
 
 We will install the relevant Python libraries ,  and write the Python script for this task .
 <br/><br/> 
+Full post with the code [here](https://eranfeit.net/one-click-segment-anything-in-python-sam-vit-h/) . 
 
 You can find the link for the [tutorial](https://youtu.be/kaMfuhp-TgM) here. 
 

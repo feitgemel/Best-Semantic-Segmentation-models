@@ -21,9 +21,9 @@ We will install the relevant Python libraries ,  and write the Python script for
 
 <br/><br/> 
 
-You can find the link for the [tutorial](https://youtu.be/8cir9HkenEY) here. 
-
-You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
+You can find the link for the [tutorial](https://youtu.be/8cir9HkenEY) here. <br>
+Link for the full post and code [here](https://eranfeit.net/segment-anything-tutorial-generate-yolov8-masks-fast/) . <br>
+You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz) <br>
 
 
 Enjoy

@@ -10,6 +10,7 @@
 This is a video tutorial on using Yolo V8 for image segmentation and flood detection. You will learn how to prepare a dataset of flood images, build and train the Yolo V8 model, and test it on new images to generate segmentation masks highlighting flooded areas. The video covers the entire process with Yolo V8, from data collection and preprocessing to model architecture, training, and evaluation.
 <br/><br/> 
 
+Link to the full [post](https://eranfeit.net/yolov8-segmentation-tutorial-for-real-flood-detection/). <br>
 You can find the link for the [tutorial](https://youtu.be/diZj_nPVLkE) here. 
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)

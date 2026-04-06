@@ -23,7 +23,8 @@ Subscribe and hit the notification bell to embark on this exciting adventure in 
 
 <br/>
 
-You can find the link for the [tutorial](https://youtu.be/eaHpGjFSFYE) here. 
+You can find the link for the [tutorial](https://youtu.be/eaHpGjFSFYE) here. <br>
+Full post and code along with explination can be found [tutorial](https://eranfeit.net/fast-yolov8-dog-segmentation-tutorial-for-video-images/) . 
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
 

@@ -1,4 +1,4 @@
-1. Download the Dog segmentation from my link : https://www.dropbox.com/scl/fi/1pkuozq4mmd1qnlopml08/Dog-segmentation-YoloV8.zip?rlkey=e2750ts6akmuj6x988iwmqlnt&st=xyptm465&dl=0
+1. Send me an email to : feitgemel@gmail.com with a request for download the dog segmentation dataset  
 
 2. Extract the zip . 
 

@@ -11,7 +11,8 @@ Unleash the power of YOLOv8 for real-time semantic segmentation in videos!
 This Python tutorial dives deep into YOLOv8's auto-labeling capabilities, guiding you through the process of automatically segmenting objects in your videos.
 <br/>
 
-You can find the link for the [tutorial](https://youtu.be/tO20weL7gsg) here. 
+Full post and code along with explination can be found [tutorial](https://eranfeit.net/boost-your-dataset-with-yolov8-auto-label-segmentation/) .<br/> 
+You can find the link for the [tutorial](https://youtu.be/tO20weL7gsg) here. <br/>
 
 You can find more cool Instance segmentation projects and tutorials in this  [playlist](https://www.youtube.com/playlist?list=PLdkryDe59y4Y24C9LW1AjffKmgGUyaInz)
 

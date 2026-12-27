@@ -1,0 +1,134 @@
+# Taku OS Cloud Phone & Python Computer Vision Setup (Windows)
+
+Complete setup guide for connecting **Taku OS Cloud Phone** (`phone.taku.ai`) to a local **Python + CUDA** Computer Vision environment on Windows.
+
+---
+
+## Prerequisites
+
+- **OS:** Windows 10/11 (64-bit).
+- **Hardware:** NVIDIA GPU for local inference (tested on RTX 3060 Ti 8GB VRAM with CUDA 12.6). *No local virtualization (BIOS/WHPX/Hyper-V) or 20 GB emulator disk space is required.*
+- **Android Platform-Tools:** `adb` installed and added to Windows `PATH` (from Android Studio or standalone Platform-Tools).
+- **Conda:** Miniconda or Anaconda installed on Windows.
+- **Taku Cloud Phone:** Access to your cloud instance at `https://phone.taku.ai/phone/`.
+
+---
+
+## 1. Connect to Taku Cloud Phone via Remote ADB Tunnel
+
+1. Open your Taku Cloud Phone in the browser and complete the initial Android setup wizard.
+2. Click **`ADB`** (top-right) and copy your `TAKU_ADB_TOKEN` from the generated connection command.
+3. Open **Anaconda Prompt** and download the bridge script once:
+
+
+
+set TAKU_ADB_TOKEN=taku_adb_v1.eyJzbG90X2lkIjoiY3ZkLTIiLCJ0b2tlbl92ZXJzaW9uIjoyLCJleHAiOjE3OTg3Mzk5ODUsInB1cnBvc2UiOiJhZGIifQ.NoXdNjg7_JJRF-fPIh1xgcXoVBUmAsJhxLuLbELHPYY
+
+
+
+
+``` Anaconda Cmd for Python
+mkdir c:\temp 2>nul
+curl -fsSL https://phone.taku.ai/tools/adb-bridge.py -o c:\temp\taku-adb.py
+
+
+Start the ADB tunnel (keep this terminal open while working):
+set TAKU_ADB_TOKEN=<YOUR_TOKEN_HERE>
+set TAKU_ADB_TOKEN=taku_adb_v1.eyJzbG90X2lkIjoiY3ZkLTIiLCJ0b2tlbl92ZXJzaW9uIjoyLCJleHAiOjE3OTgxMDk3NTAsInB1cnBvc2UiOiJhZGIifQ.Dtiwln7dZfD-qd9SRbnvT9BEjDEc0fdhXI-Oecc3JyY
+
+python c:\temp\taku-adb.py --port 15555 --url wss://phone.taku.ai/adb/connect
+
+The Exprected result :
+(taku-cv) C:\Users\eran_>python c:\temp\taku-adb.py --port 15555 --url wss://phone.taku.ai/adb/connect
+[taku-adb] 本地 ADB 隧道已就绪: 127.0.0.1:15555 -> wss://phone.taku.ai/adb/connect
+[taku-adb] 首次连接请在云手机浏览器画面点击「始终允许此计算机调试」，然后即可使用:
+           adb -s 127.0.0.1:15555 shell
+[taku-adb] 保持此终端运行（按 Ctrl+C 断开）。
+[taku-adb] already connected to 127.0.0.1:15555
+
+
+
+Check the connection :
+1. Open Anaconda Command  :
+2. Run this command 
+
+adb devices
+
+The result :
+
+(base) C:\Users\eran_>adb devices
+List of devices attached
+127.0.0.1:15555 unauthorized
+
+3. Go back to the Emulator page and click "Allow"
+
+4. Run again the command :
+adb devices
+
+The expected result is :
+(base) C:\Users\eran_>adb devices
+List of devices attached
+127.0.0.1:15555 device
+
+=====================================================================
+### 2. Upload the test Image 
+
+Upload the image to the Emulator Galley :
+
+adb -s 127.0.0.1:15555 push C:/Python-Code/Tasks/TakuOS/Test.jpg /sdcard/Pictures/Test.jpg
+
+The expected result :
+
+(base) C:\Users\eran_>adb -s 127.0.0.1:15555 push C:/Python-Code/Tasks/TakuOS/Test.jpg /sdcard/Pictures/Test.jpg
+C:/Python-Code/Tasks/TakuOS/Test.jpg: 1 file pushed, 0 skipped. 45.3 MB/s (517421 bytes in 0.011s)
+
+The image will be upload the "Pictures" folder (not in the photos galery)
+
+=======================================================================
+### 3. Setup Python Enviroment :
+
+conda create -n taku-cv python=3.11.9 -y
+conda activate taku-cv
+
+# Find your CUDA version:
+nvcc --version
+# CUDA 12.6
+
+# Install PyTorch (CUDA 12.6) + dependencies:
+pip install torch==2.6.0 torchvision==0.21.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu126
+
+More Libraries :
+
+pip install ultralytics==8.3.55
+pip install sam2==1.1.0
+pip install timm==1.0.12
+pip install transformers==4.47.1
+pip install opencv-python==4.10.0.84
+pip install pandas==2.2.3
+pip install numpy==1.26.4
+pip install pillow==11.0.0
+pip install scipy==1.14.1
+pip install pure-python-adb==0.3.0.dev0
+pip install adbutils==2.8.0
+pip install pydantic==2.10.3
+pip install tqdm==4.67.1
+
+
+
+
+===================================================================
+### If there ia connection problem :
+
+
+Run a new Anaconda command :
+set TAKU_ADB_TOKEN=taku_adb_v1.eyJzbG90X2lkIjoiY3ZkLTIiLCJ0b2tlbl92ZXJzaW9uIjoyLCJleHAiOjE3OTgxMDk3NTAsInB1cnBvc2UiOiJhZGIifQ.Dtiwln7dZfD-qd9SRbnvT9BEjDEc0fdhXI-Oecc3JyY
+python c:\temp\taku-adb.py --port 15555 --url wss://phone.taku.ai/adb/connect
+
+
+In the Second Anaconda command :
+
+adb kill-server
+adb start-server
+adb connect 127.0.0.1:15555
+
+=============================
